@@ -252,9 +252,5 @@
 
 #### MinorHaze — Real-Time Haze Removal Accelerator
 
-<div align="center">
-  <img src="image/minorhaze_overview.svg" alt="Hardware overview of MinorHaze" width="85%" />
-  <br/>
-  <i style="white-space: nowrap;">Line-buffered image-processing engine: <b>P</b>-lane PPU array with FIFO input buffering and parameterizable output layout (stream / frame / fused), feeding downstream CNNs.</i>
-</div>
+- [Hardware overview diagram](image/minorhaze_overview.svg) · [draw.io source](minorhaze-hardware-overview.drawio)
 
