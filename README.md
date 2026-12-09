@@ -16,6 +16,7 @@
 - 🔬 Currently **TAPING OUT** via *Tiny Tapeout Shuttle*
 - 🎤 IELTS 7.0 | International conference speaker | Lived & worked independently in the UK for 2 months
 - 📧 yutongchen@mail.ustc.edu.cn
+- 🌐 [Personal Homepage](https://yutongchenvictor.github.io/)
 - 📍 Shanghai (primary), also Hefei & Suzhou
 
 <br/>
