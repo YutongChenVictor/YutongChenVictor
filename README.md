@@ -248,3 +248,13 @@
   <i style="white-space: nowrap;">Hardware UDP/IP stack at <b>322 MHz</b> over Xilinx CMAC US+ 100GbE hard MAC on XCVU13P (SN1000 SmartNIC), <b>99.6 Gbps</b> throughput. (closed source)</i>
 </div>
 
+<br/>
+
+#### MinorHaze — Real-Time Haze Removal Accelerator
+
+<div align="center">
+  <img src="image/minorhaze_overview.svg" alt="Hardware overview of MinorHaze" width="85%" />
+  <br/>
+  <i style="white-space: nowrap;">Line-buffered image-processing engine: <b>P</b>-lane PPU array with FIFO input buffering and parameterizable output layout (stream / frame / fused), feeding downstream CNNs.</i>
+</div>
+
