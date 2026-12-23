@@ -210,8 +210,7 @@
 - **Trading Systems Intern (LLM Agent)** @ Undisclosed — Remote & Onsite
 - **Trading Systems Intern (HPC)** @ Undisclosed — Remote
 - **Robotics Intern** @ Roboparty — Onsite
-
-*Currently on a break between internships — open to interesting conversations.*
+- **Storage Algorithm Intern** @ Huawei — Onsite
 
 <br/>
 
